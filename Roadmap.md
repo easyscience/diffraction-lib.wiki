@@ -38,21 +38,6 @@ Implementation status:
 | Lengths _a, b, c_       | :white_check_mark: | :white_check_mark: |
 | Angles _α, β, γ_        | :white_check_mark: | :white_check_mark: |
 
-### Space Group
-
-| Feature<img width=430/>            | LIB<img width=70/> | APP<img width=70/> |
-| ---------------------------------- | ------------------ | ------------------ |
-| Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: |
-| Space group IT number              | :date:             | :date:             |
-| IT coordinate system code          | :white_check_mark: | :white_check_mark: |
-
-### Cell
-
-| Feature<img width=430/> | LIB<img width=70/> | APP<img width=70/> |
-| ----------------------- | ------------------ | ------------------ |
-| Lengths _a, b, c_       | :white_check_mark: | :white_check_mark: |
-| Angles _α, β, γ_        | :white_check_mark: | :white_check_mark: |
-
 ### Atom Sites
 
 | Feature<img width=430/>                        | LIB<img width=70/> | APP<img width=70/> |
@@ -135,11 +120,11 @@ Implementation status:
 
 ### Background
 
-| Feature<img width=430/>                            | LIB<img width=70/> | APP<img width=70/> |
-| -------------------------------------------------- | ------------------ | ------------------ |
-| Chebyshev polynomial type<br/>_order, coefficient_ | :white_check_mark: | :date:             |
-| Line segments type<br/>_x, y_                      | :white_check_mark: | :white_check_mark: |
-| Line segments type<br/>_x, y_ (auto-detection)     | :date:             | :date:             |
+| Feature<img width=430/>                        | LIB<img width=70/> | APP<img width=70/> |
+| ---------------------------------------------- | ------------------ | ------------------ |
+| Chebyshev polynomial type _order, coefficient_ | :white_check_mark: | :date:             |
+| Line segments type _x, y_                      | :white_check_mark: | :white_check_mark: |
+| Line segments type _x, y_ (auto-detection)     | :date:             | :date:             |
 
 ### Preferred Orientation
 
