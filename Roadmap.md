@@ -137,8 +137,9 @@ Implementation status:
 
 | Feature<img width=430/>                            | LIB<img width=70/> | APP<img width=70/> |
 | -------------------------------------------------- | ------------------ | ------------------ |
-| Line segments type<br/>_x, y_                      | :white_check_mark: | :white_check_mark: |
 | Chebyshev polynomial type<br/>_order, coefficient_ | :white_check_mark: | :date:             |
+| Line segments type<br/>_x, y_                      | :white_check_mark: | :white_check_mark: |
+| Line segments type<br/>_x, y_ (auto-detection)     | :date:             | :date:             |
 
 ### Preferred Orientation
 
