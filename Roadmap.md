@@ -64,8 +64,9 @@ Implementation status:
 
 | Feature<img width=430/>                               | LIB<img width=70/> | APP<img width=70/> |
 | ----------------------------------------------------- | ------------------ | ------------------ |
-| Magnetic Space Groups                                 | :date:             | :date:             |
 | Irreducible representations                           | :date:             | :date:             |
+| Magnetic Space Groups                                 | :date:             | :date:             |
+| Symmetry-adapted modes                                | :date:             | :date:             |
 | Magnetic propagation vector (_kx, ky, kz_)            | :date:             | :date:             |
 | Magnetic moments (_mx, my, mz_)                       | :date:             | :date:             |
 | Local Susceptibility (_𝜒11, 𝜒22, 𝜒33, 𝜒12, 𝜒13, 𝜒23_) | :date:             | :date:             |
