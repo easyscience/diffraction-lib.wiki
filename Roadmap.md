@@ -32,7 +32,7 @@ Implementation status:
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 
-| Feature<img width=400/>            | LIB<img width=40/> | APP<img width=40/> |
+| Feature<img width=400/>            | LIB<img width=40/> | APP<img width=37/> |
 | ---------------------------------- | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: |
 | Space group IT number              | :date:             | :date: 4/5         |
