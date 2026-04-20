@@ -25,10 +25,17 @@ Implementation status:
 
 ### Space Group
 
-| Feature<img width=430/>            | LIB<img width=70/> | APP<img width=70/> |
+| Feature<img width=400/>            | LIB<img width=55/> | LIB<img width=55/> | APP<img width=55/> |
+| ---------------------------------- | ------------------ | ------------------ | ------------------ |
+| Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Space group IT number              | :date: `highest`   | :date:             | :date:             |
+| IT coordinate system code          | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+
+
+| Feature<img width=400/>            | LIB<img width=55/> | APP<img width=55/> |
 | ---------------------------------- | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: |
-| Space group IT number              | :date:             | :date:             |
+| Space group IT number              | :date: `highest`   | :date:             |
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: |
 
 ### Cell
