@@ -28,14 +28,14 @@ Implementation status:
 | Feature<img width=400/>            | LIB<img width=40/> | LIB<img width=40/> | APP<img width=40/> |
 | ---------------------------------- | ------------------ | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: | :white_check_mark: |
-| Space group IT number              | :date: 5           | :date:             | :date:       |
+| Space group IT number              | :date: 5/5         | :date:             | :date:       |
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 
 | Feature<img width=400/>            | LIB<img width=40/> | APP<img width=40/> |
 | ---------------------------------- | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: |
-| Space group IT number              | :date:             | :date: 4           |
+| Space group IT number              | :date:             | :date: 4/5         |
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: |
 
 
