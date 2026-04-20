@@ -35,7 +35,7 @@ Implementation status:
 | Feature<img width=400/>            | LIB<img width=70/> | APP<img width=70/> |
 | ---------------------------------- | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: |
-| Space group IT number              | :date:             | :date: `highest`   |
+| Space group IT number              | :date:             | :date: ★★★★☆       |
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: |
 
 ### Cell
