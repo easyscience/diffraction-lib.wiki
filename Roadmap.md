@@ -31,7 +31,7 @@ Implementation status:
 | Space group IT number              | :date: 5/5         | :date:             | :date:             |
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
-| Feature<img width=400/>            | CLI<img width=39/> | CLI<img width=39/> | CLI<img width=39/> |
+| Feature<img width=400/>            | CLI<img width=40/> | CLI<img width=40/> | CLI<img width=40/> |
 | ---------------------------------- | ------------------ | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Space group IT number              | :date: 5/5         | :date:             | :date:             |
