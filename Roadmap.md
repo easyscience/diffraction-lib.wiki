@@ -25,25 +25,25 @@ Implementation status:
 
 ### Space Group
 
-| Feature<img width=500/>            | LIB<img width=40/> | LIB<img width=40/> | LIB<img width=40/> |
+| Feature<img width=520/>            | LIB<img width=40/> | LIB<img width=40/> | LIB<img width=40/> |
 | ---------------------------------- | ------------------ | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Space group IT number              | :date: 5/5         | :date:             | :date:             |
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
-| Feature<img width=500/>            | CLI<img width=40/> | CLI<img width=40/> | CLI<img width=40/> |
+| Feature<img width=520/>            | CLI<img width=40/> | CLI<img width=40/> | CLI<img width=40/> |
 | ---------------------------------- | ------------------ | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Space group IT number              | :date: 5/5         | :date:             | :date:             |
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
-| Feature<img width=500/>            | APP<img width=33/> | APP<img width=33/> | APP<img width=33/> |
+| Feature<img width=520/>            | APP<img width=33/> | APP<img width=33/> | APP<img width=33/> |
 | ---------------------------------- | ------------------ | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 | Space group IT number              | :date: 5/5         | :date:             | :date: 4/5         |
 | IT coordinate system code          | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
-| Feature<img width=500/>            | APP<img width=33/> | APP<img width=33/> |
+| Feature<img width=520/>            | APP<img width=33/> | APP<img width=33/> |
 | ---------------------------------- | ------------------ | ------------------ |
 | Hermann-Mauguin space-group symbol | :white_check_mark: | :white_check_mark: |
 | Space group IT number              | :date: 5/5         | :date:             |
